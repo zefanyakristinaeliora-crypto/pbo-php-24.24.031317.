@@ -1,0 +1,13 @@
+{
+    "name": "pti/perpustakaan",
+    "description": "Praktikum PBO Pertemuan 7 - proyek perpustakaan",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
