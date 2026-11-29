@@ -1,4 +1,4 @@
-# Praktikum PBO – Pertemuan 2
+# Praktikum PBO - Pertemuan 3
 
 **Nama:** Indah Awaliya  
 **NIM:** 24.24.031317  
@@ -6,30 +6,29 @@
 **Universitas:** Universitas Muhammadiyah Palangka Raya  
 **Tahun:** 2026
 
-## Tujuan
-Memahami class, object, properti, method, constructor, `$this`, serta konvensi penulisan PHP PSR-12.
+## Enkapsulasi: Visibility, Getter, dan Setter
 
-## File
-- `Mahasiswa.php`: class Mahasiswa, constructor, `info()` dan `predikat()`.
-- `Produk.php`: class Produk, constructor dan `totalNilai()`.
-- `index.php`: membuat tiga object Mahasiswa dan satu object Produk serta menampilkan hasilnya.
+Program ini menggunakan data simulasi untuk mempelajari perlindungan properti dengan `private`, akses melalui method `public`, serta validasi transaksi dan data siswa.
+
+- `Rekening.php`: nomor, pemilik, saldo, riwayat transaksi, setor, tarik, transfer, dan getter.
+- `Siswa.php`: getter dan setter nama serta nilai dengan validasi nama tidak kosong dan nilai 0-100.
+- `index.php`: demonstrasi transaksi, validasi, dan dua contoh akses ilegal dalam komentar.
 
 ## Cara menjalankan
-Dari folder `pertemuan-02`, jalankan `php index.php` di terminal.
 
-## Hasil
-Data mahasiswa adalah simulasi. Untuk latihan tiga kategori, aturan predikat yang digunakan: IPK >= 3,51 = Cumlaude; IPK >= 3,01 dan < 3,51 = Sangat Memuaskan; IPK < 3,01 = Memuaskan. Ini bukan aturan resmi kelulusan universitas.
+Dari folder utama repositori:
 
-| Nama | IPK | Predikat |
-|---|---:|---|
-| Ayu | 3,80 | Cumlaude |
-| Budi | 3,30 | Sangat Memuaskan |
-| Citra | 2,85 | Memuaskan |
+```sh
+cd pertemuan-03
+php index.php
+```
 
-Produk Buku Tulis: Rp 5.000 x 20 = Rp 100.000.
+PHP 8.2 atau lebih baru diperlukan.
 
-## Kesimpulan
-Class adalah rancangan objek. Constructor mengisi properti ketika objek dibuat, sementara method mengolah data milik objek. `$this` mengacu pada objek yang sedang aktif. Pemisahan class dan file utama memudahkan pemeliharaan program.
+## Hasil pengujian
 
-## Penggunaan AI
-ChatGPT digunakan sebagai alat bantu penyusunan contoh kode dan penjelasan praktikum.
+Rekening Ayu menerima setoran Rp500.000, melakukan penarikan Rp100.000 dan transfer Rp150.000 kepada Budi. Saldo akhir Ayu Rp250.000 dan Budi Rp350.000. Transfer Rp900.000 ditolak karena saldo tidak mencukupi. Nama kosong, nilai 150, dan nilai -10 ditolak. Nilai 90 diterima.
+
+Enkapsulasi mencegah perubahan saldo atau nilai secara langsung dari luar class. Dua contoh akses ilegal tetap dikomentari agar program berjalan normal.
+
+Program ini adalah simulasi pembelajaran, bukan aplikasi perbankan nyata.
