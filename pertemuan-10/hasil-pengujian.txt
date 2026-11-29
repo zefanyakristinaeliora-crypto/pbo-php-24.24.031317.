@@ -1,0 +1,8 @@
+SISTEM INFORMASI PERPUSTAKAAN SEKOLAH
+Jumlah buku: 2
+Peran pengguna: Anggota dan Petugas
+Ayu meminjam Laskar Pelangi (petugas: Budi)
+Status buku: Dipinjam
+Ditolak: Buku sedang dipinjam.
+Denda: Rp2.000
+Status akhir: Tersedia
