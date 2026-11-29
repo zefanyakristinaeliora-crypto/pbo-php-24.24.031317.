@@ -1,0 +1,4 @@
+Pengujian PHP 8.4.24 (CLI)
+Perintah: php uji-final.php.txt
+PHP Fatal error: Cannot override final method Pegawai::info()
+Exit code: 255 (kegagalan yang diharapkan)

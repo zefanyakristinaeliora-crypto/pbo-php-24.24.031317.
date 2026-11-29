@@ -1,0 +1,10 @@
+SIMULASI GAJI PEGAWAI
+Sekolah: Sekolah Contoh
+Guru - Bu Sari: Rp 5.200.000
+Staf - Pak Budi: Rp 3.500.000
+Honorer - Pak Andi: Rp 1.200.000
+Bagian staf: Administrasi
+Total gaji: Rp 9.900.000
+
+UJI FINAL METHOD
+Lihat uji-final.php.txt untuk contoh override yang ditolak PHP.
