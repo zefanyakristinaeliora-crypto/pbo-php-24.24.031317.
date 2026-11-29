@@ -1,0 +1,11 @@
+PERHITUNGAN BANGUN DATAR
+Lingkaran, luas 153.94, keliling 43.98
+Persegi, luas 16.00, keliling 16.00
+Lingkaran, luas 38.48, keliling 21.99
+Segitiga, luas 6.00, keliling 12.00
+Persegi Panjang, luas 40.00, keliling 26.00
+
+SIMULASI NOTIFIKASI
+Email: Jadwal praktikum PBO telah tersedia.
+WhatsApp: Jadwal praktikum PBO telah tersedia.
+SMS: Jadwal praktikum PBO telah tersedia.
